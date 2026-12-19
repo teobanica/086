@@ -1,0 +1,31 @@
+{
+  "title": "Free transport and large submatrices of quantum rotations",
+  "description": "<p>We show that a fixed positive fraction of the entries of a free orthogonal or unitary matrix can generate a free group factor. In fact we obtain semicircular and circular models at the C*-level whenever each row and column contains at most 10<sup>&minus;7</sup>N selected entries. We study uniform approximation of the rescaled orthogonal entries by free semicircular generators, testing polynomials of bounded degree with semicircular L<sup>2</sup>-norm at most one. For a square of side k and fixed m &ge; 1 the error in operator norm through degree 2m or 2m+1 tends to zero exactly when k = o(N<sup>1/m</sup>). On the full diagonal the quartic error tends to zero and the error through degree 6 tends to 2. Our method is a free transport construction using operator norms of the cumulants, which allows any prescribed subfamily to stay fixed. Conversely the entries of an a &times; b rectangle with a + b &gt; N do not have maximal free entropy dimension. We also obtain results for mixed q-Gaussians, corners of free Grassmannians and Fourier coefficients of quantum reflection groups.</p><p>The record contains the paper, its LaTeX source and the programs used for the numerical and combinatorial checks.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Universit\u00e9",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "ChatGPT"
+    }
+  ],
+  "keywords": [
+    "free transport",
+    "free orthogonal quantum group",
+    "free unitary quantum group",
+    "free group factor",
+    "semicircular system",
+    "free cumulants",
+    "free Fisher information",
+    "mixed q-Gaussians",
+    "free Grassmannian",
+    "quantum reflection group"
+  ]
+}
