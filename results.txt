@@ -1,0 +1,88 @@
+--- appell.py ---
+max |tau(W_w)|, w nonempty        : 0
+Lemma 2.3 product formula, error  : 6.522560269672795e-16
+Lemma 2.4 triple product, error   : 3.0531133177191805e-15
+Gram recursion (Section 3), error : 6.661338147750939e-16
+Lemma 2.3 partition formula, error: 1.4988010832439613e-15
+--- mixed.py ---
+eta=0.3429  moment vs cumulant expansion: 2.2e-16  gamma(K4)-eta: -5.6e-17  gamma(K6)=0.26409 <= 0.39308 <= 240.81906
+eta=0.1177  moment vs cumulant expansion: 8.9e-16  gamma(K4)-eta: 0.0e+00  gamma(K6)=0.02478 <= 0.04316 <= 28.35274
+eta=0.2621  moment vs cumulant expansion: 0.0e+00  gamma(K4)-eta: 0.0e+00  gamma(K6)=0.17464 <= 0.22401 <= 140.63939
+--- cycles.py ---
+Lemma 7.2: 696 cuts of cyclic traces, largest norm/bound = 1.000
+--- fourth.py ---
+Fourth cumulant on 60 random families: bounds hold | min gamma/lower = 1.000, max gamma/upper = 1.000
+--- linear_checks.py ---
+All 500 linear slice tests passed.
+--- matrix_checks.py ---
+Checked all 526 nonempty supports for N=2,3.
+Both sharp cases passed for N=4,...,10 and all admissible D.
+--- quantitative.py ---
+Exact squared fourth norm and radial variance on 526 supports for N=2,3.
+Exact sixth Wick traces and normalized sum at N=2,3,4,10,64,101.
+Square of side k at N=k^2. Euclidean fourth norm from the counts:
+  k=   2  norm=1.372750685
+  k=   4  norm=1.422702725
+  k=  16  norm=1.416316076
+  k= 256  norm=1.414224184
+  k=4096  norm=1.414213604
+--- euler.py ---
+Lemma 10.1: 20713 triples (sigma,p,q) with n<=4, arbitrary partitions and pairings: 0 violations, 3721 equalities
+Polygon observation: 16866 (pairing, cut, cycle) cases with n<=6: 0 with more than 2 changes of side
+--- projective.py ---
+Proposition 10.3 on 24 random Hermitian families, N = 4,...,7.
+   largest gamma(K_n)/(D_A D_B)^((n-2)/2): n=3: 0.146  n=4: 0.487
+Corner of size a of the projection u P_b u^t:
+   N=  16 a=2 b=   8  D_A D_B = 0.2500  ratios n=3: 0.000  n=4: 0.116
+   N=  64 a=2 b=  32  D_A D_B = 0.0625  ratios n=3: 0.000  n=4: 0.122
+   N=1024 a=2 b= 512  D_A D_B = 0.0039  ratios n=3: 0.000  n=4: 0.125
+   N=  64 a=2 b=   2  D_A D_B = 1.0000  ratios n=3: 0.895  n=4: 0.791
+   N=1024 a=2 b=   2  D_A D_B = 1.0000  ratios n=3: 0.993  n=4: 0.986
+   N=1024 a=2 b=1000  D_A D_B = 0.0020  ratios n=3: 0.022  n=4: 0.021
+   N=  64 a=3 b=  32  D_A D_B = 0.0938  ratios n=3: 0.000  n=4: 0.123
+   N=  64 a=3 b=   4  D_A D_B = 0.7500  ratios n=3: 0.813  n=4: 0.647
+   N=1024 a=3 b=   4  D_A D_B = 0.7500  ratios n=3: 0.988  n=4: 0.975
+   N=1024 a=3 b= 100  D_A D_B = 0.0300  ratios n=3: 0.726  n=4: 0.504
+--- gap.py ---
+N=2: inequalities verified for n<=4, least margin 0.1667
+N=3: inequalities verified for n<=3, least margin 0.0006
+N=4: inequalities verified for n<=2, least margin 0.0004
+N=5: inequalities verified for n<=2, least margin 0.0001
+N>=800, h>=400: increasing >= 2.4372, decreasing <= 2.000003, middle <= 0.200000, gap >= 0.2372
+--- fourier.py ---
+s = 1        largest |K_n| N^(n/2-1), n=3,...,6:
+   N= 16: 1.107 1.312 1.662 2.834   (444 words)
+   N= 64: 1.024 1.066 1.127 2.167   (444 words)
+   N=256: 1.006 1.016 1.030 2.040   (444 words)
+s = 2        largest |K_n| N^(n/2-1), n=3,...,6:
+   N= 16: 0.000 1.133 0.000 2.000   (444 words)
+   N= 64: 0.000 1.032 0.000 2.000   (444 words)
+   N=256: 0.000 1.008 0.000 2.000   (444 words)
+s = 3        largest |K_n| N^(n/2-1), n=3,...,6:
+   N= 16: 1.000 1.067 1.133 2.000   (444 words)
+   N= 64: 1.000 1.016 1.032 2.000   (444 words)
+   N=256: 1.000 1.004 1.008 2.000   (444 words)
+s = infinity largest |K_n| N^(n/2-1), n=3,...,6:
+   N= 16: 0.000 1.067 0.000 2.000   (444 words)
+   N= 64: 0.000 1.016 0.000 2.000   (444 words)
+   N=256: 0.000 1.004 0.000 2.000   (444 words)
+--- flow.py ---
+eps=0.040 DMAX=4  max|K3|=0.0362 max|K4|=0.0411  M(K)=43.077  selfadjointness defect 1.9e-18
+   max moment error by order: 2: 1.20e-06  3: 5.23e-05  4: 1.42e-04  5: 2.43e-04  6: 4.36e-03
+   Im K_3(1,2,3) = -0.03091, tau(Y1Y2Y3) = 0.01877-0.03091i
+eps=0.040 DMAX=5  max|K3|=0.0362 max|K4|=0.0411  M(K)=43.077  selfadjointness defect 1.9e-18
+   max moment error by order: 2: 7.78e-07  3: 3.80e-05  4: 1.60e-04  5: 1.29e-04  6: 6.05e-04
+   Im K_3(1,2,3) = -0.03091, tau(Y1Y2Y3) = 0.01879-0.03091i
+eps=0.020 DMAX=4  max|K3|=0.0181 max|K4|=0.0205  M(K)=21.538  selfadjointness defect 1.7e-18
+   max moment error by order: 2: 7.29e-08  3: 3.04e-06  4: 1.65e-05  5: 1.32e-05  6: 1.13e-03
+   Im K_3(1,2,3) = -0.01545, tau(Y1Y2Y3) = 0.00938-0.01545i
+eps=0.020 DMAX=5  max|K3|=0.0181 max|K4|=0.0205  M(K)=21.538  selfadjointness defect 9.7e-19
+   max moment error by order: 2: 1.07e-08  3: 7.27e-07  4: 2.92e-06  5: 3.31e-06  6: 6.92e-06
+   Im K_3(1,2,3) = -0.01545, tau(Y1Y2Y3) = 0.00938-0.01545i
+eps=0.010 DMAX=4  max|K3|=0.0090 max|K4|=0.0103  M(K)=10.769  selfadjointness defect 8.9e-19
+   max moment error by order: 2: 4.43e-09  3: 1.98e-07  4: 1.99e-06  5: 8.42e-07  6: 2.90e-04
+   Im K_3(1,2,3) = -0.00773, tau(Y1Y2Y3) = 0.00469-0.00773i
+eps=0.010 DMAX=5  max|K3|=0.0090 max|K4|=0.0103  M(K)=10.769  selfadjointness defect 6.6e-19
+   max moment error by order: 2: 7.46e-10  3: 2.04e-08  4: 8.02e-08  5: 2.10e-07  6: 6.54e-07
+   Im K_3(1,2,3) = -0.00773, tau(Y1Y2Y3) = 0.00469-0.00773i
+All 12 checks passed.
